@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Level/Scenes/MainMenu.unity
+    guid: 9e53a0490304b46a2b34471b1568c1e5
+  - enabled: 1
+    path: Assets/Level/Scenes/Kos.unity
+    guid: f89740a584ddc4d4baef6dcf160a0d5d
+  m_configObjects: {}
